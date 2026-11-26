@@ -71,4 +71,8 @@ Tested in one Intune environment. Test on a non-production Mac first.
 ## Credits
 
 - [SwiftDialog](https://github.com/swiftDialog/swiftDialog) by Bart Reardon draws all windows.
-- The uninstall logic is based on an existing Jamf-style `AppDelete.sh` script. Add the original author here.
+- The uninstall logic (`AppDelete.sh`) is adapted from an existing Jamf-style SwiftDialog script, reworked for Intune with a JSON/jq selection flow, path validation and protected-app checks.
+
+## License
+
+[MIT](LICENSE)

@@ -71,8 +71,8 @@ Tested in one Intune environment. Test on a non-production Mac first.
 ## Credits
 
 - [SwiftDialog](https://github.com/swiftDialog/swiftDialog) by Bart Reardon draws all windows.
-- The uninstall logic (`AppDelete.sh`) is adapted from an existing Jamf-style SwiftDialog script, reworked for Intune with a JSON/jq selection flow, path validation and protected-app checks.
+- The uninstall logic (`AppDelete.sh`) is adapted from [AppDelete](https://github.com/ScottEKendall/JAMF-Pro-Scripts/tree/main/AppDelete) by Scott E. Kendall (GPL-3.0). Changes: Swedish/English UI texts, Intune instead of Jamf (no Jamf policy triggers), and the surrounding installer, sudoers helper, launcher app and shortcut agents are new.
 
 ## License
 
-[MIT](LICENSE)
+GNU General Public License v3.0, see [LICENSE](LICENSE). This is a modified version of GPL-3.0 licensed software.

@@ -9,6 +9,10 @@
 #   - a LaunchAgent that puts a shortcut on the Desktop at every login if it is missing
 #   - a LaunchAgent that checks the shortcut every 15 minutes and recreates it if it was deleted
 #
+# The embedded AppDelete.sh is adapted from "AppDelete" by Scott E. Kendall
+# (https://github.com/ScottEKendall/JAMF-Pro-Scripts, GPL-3.0) and modified for Intune.
+# This work is licensed under the GNU General Public License v3.0, see LICENSE.
+#
 VERSION="1.0"
 
 # "true" = put a copy of the logs on the user's Desktop (AppUninstaller-log.txt).
